@@ -1,0 +1,31 @@
+.mouse-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 450px;
+  height: 450px;
+
+  pointer-events: none;
+
+  z-index: 9999;
+
+  transform: translate(
+    calc(var(--mouse-x, 50vw) - 50%),
+    calc(var(--mouse-y, 50vh) - 50%)
+  );
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(237, 22, 80, 0.035) 25%,
+    rgba(255, 255, 255, 0.015) 45%,
+    transparent 70%
+  );
+
+  filter: blur(20px);
+
+  transition: transform 0.08s linear;
+}
